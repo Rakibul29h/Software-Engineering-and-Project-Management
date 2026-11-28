@@ -198,11 +198,26 @@ Explain any four fundamental UI design principles (e.g., learnability, user fami
 
 ### Answer
 
-Any four:
-1. **Learnability:** the UI should be easy to learn so new users become productive quickly.
-2. **User familiarity:** use concepts and terms users already know from their own work, not computer jargon.
-3. **Consistency:** similar operations should look and behave the same way throughout the system.
-4. **Minimal surprise:** the system should behave as users expect, with no unexpected actions.
-5. **Recoverability:** let users recover from mistakes (undo, confirmation for destructive actions).
-6. **User guidance:** give helpful feedback, error messages and context-sensitive help.
-7. **User diversity:** support different kinds of users (novice/expert, disabilities, languages).
+
+ Four UI Design Principles
+
+ 1. Learnability
+The UI should be simple and easy to learn so that new users can use the system quickly without much training.
+
+**Example:** Clear buttons like Login, Search, and Submit.
+
+2. User Familiarity
+The system should use familiar words, symbols, and concepts instead of difficult technical terms.
+
+**Example:** Using a dustbin icon to represent Delete.
+
+3. Consistency
+Similar buttons, menus, and operations should look and work the same throughout the system.
+
+**Example:** Using the same design and color for all Save buttons.
+
+4. Minimal Surprise
+The system should behave as users expect and should not perform unexpected actions.
+
+**Example:** Asking for confirmation before deleting a file.
+

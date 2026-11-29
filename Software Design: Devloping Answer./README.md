@@ -10,6 +10,9 @@ Student Id: IT-24029
 
 ---
 
+## UML Diagram Website link:
+https://rakibul29hr-academic.github.io/UML/
+
 ## Q1. Design Fundamentals [4 Marks]
 
 **(a)** Define software design in the general sense, and state what the input of the design process is in the case of software. [2]

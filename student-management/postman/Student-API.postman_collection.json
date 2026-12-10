@@ -1,0 +1,56 @@
+{
+  "info": {
+    "name": "Student Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" }
+  ],
+  "item": [
+    {
+      "name": "1. Add Student (POST)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 101,\n  \"name\": \"Rakibul Islam\",\n  \"email\": \"rahim@gmail.com\",\n  \"department\": \"ICT\",\n  \"semester\": \"5th\"\n}"
+        },
+        "url": { "raw": "{{baseUrl}}/api/students", "host": ["{{baseUrl}}"], "path": ["api", "students"] }
+      }
+    },
+    {
+      "name": "2. Get All Students (GET)",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{baseUrl}}/api/students", "host": ["{{baseUrl}}"], "path": ["api", "students"] }
+      }
+    },
+    {
+      "name": "3. Get Student By ID (GET)",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{baseUrl}}/api/students/101", "host": ["{{baseUrl}}"], "path": ["api", "students", "101"] }
+      }
+    },
+    {
+      "name": "4. Update Student (PUT)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 101,\n  \"name\": \"Rakibul Islam\",\n  \"email\": \"rakibul2170@gmail.com\",\n  \"department\": \"ICT\",\n  \"semester\": \"6th\"\n}"
+        },
+        "url": { "raw": "{{baseUrl}}/api/students/101", "host": ["{{baseUrl}}"], "path": ["api", "students", "101"] }
+      }
+    },
+    {
+      "name": "5. Delete Student (DELETE)",
+      "request": {
+        "method": "DELETE",
+        "url": { "raw": "{{baseUrl}}/api/students/101", "host": ["{{baseUrl}}"], "path": ["api", "students", "101"] }
+      }
+    }
+  ]
+}
